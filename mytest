@@ -1,0 +1,193 @@
+{
+  "connections": [
+    {
+      "from_node": "START_1770908733",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770908776",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770908878",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "END_1770909252",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770908885",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "END_1770909252",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770908776",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "FAN_1770909212",
+      "to_port": 0
+    },
+    {
+      "from_node": "FAN_1770909212",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770908878",
+      "to_port": 0
+    },
+    {
+      "from_node": "FAN_1770909212",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770908885",
+      "to_port": 0
+    }
+  ],
+  "edge_effects": {
+    "CHOICE_1770908878|0|END_1770909252|0": [],
+    "CHOICE_1770908885|0|END_1770909252|0": [],
+    "FAN_1770908834|2|CHOICE_1770908885|0": [],
+    "FAN_1770908834|5|CHOICE_1770908878|0": [],
+    "FAN_1770908834|7|CHOICE_1770908885|0": [],
+    "FAN_1770909212|0|CHOICE_1770908878|0": [],
+    "FAN_1770909212|0|CHOICE_1770908885|0": [],
+    "FAN_1770909212|1|CHOICE_1770908878|0": [],
+    "FAN_1770909212|1|CHOICE_1770908885|0": [],
+    "LINE_1770908776|0|FAN_1770908834|0": [],
+    "LINE_1770908776|0|FAN_1770909212|0": [],
+    "START_1770908733|0|LINE_1770908776|0": []
+  },
+  "nodes": [
+    {
+      "effects": [
+        {
+          "quest_id": "quest_id1",
+          "type": "START_QUEST"
+        },
+        {
+          "count": 3,
+          "item_id": "item_id2",
+          "type": "GIVE_ITEM"
+        }
+      ],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "START_1770908733",
+      "node_id": "",
+      "node_type": 0,
+      "pos": {
+        "x": 100.0,
+        "y": 100.0
+      },
+      "size": {
+        "x": 289.0,
+        "y": 471.0
+      }
+    },
+    {
+      "effects": [
+        {
+          "quest_id": "quest_id3",
+          "type": "START_QUEST"
+        }
+      ],
+      "fields": {
+        "line_text": "this tecxt works\n",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": "this"
+      },
+      "kind": "node",
+      "name": "LINE_1770908776",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": 480.0,
+        "y": 120.0
+      },
+      "size": {
+        "x": 340.000030517578,
+        "y": 441.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "test1",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770908878",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 1380.0,
+        "y": -80.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "test2",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770908885",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 1380.0,
+        "y": 160.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "END_1770909252",
+      "node_id": "",
+      "node_type": 6,
+      "pos": {
+        "x": 1800.0,
+        "y": 120.0
+      },
+      "size": {
+        "x": 160.0,
+        "y": 148.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "FAN_1770909212",
+      "node_id": "",
+      "node_type": 2,
+      "pos": {
+        "x": 920.0,
+        "y": 140.0
+      },
+      "size": {
+        "x": 323.0,
+        "y": 162.0
+      }
+    }
+  ],
+  "version": 1
+}

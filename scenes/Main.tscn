@@ -1,0 +1,219 @@
+[gd_scene load_steps=3 format=3 uid="uid://crsvmxsnipoeu"]
+
+[ext_resource type="Script" uid="uid://2h5esouxwf68" path="res://scripts/editor_shell.gd" id="1_0bbpv"]
+[ext_resource type="Script" uid="uid://bbl8pqfola0tp" path="res://scripts/graph_workspace.gd" id="2_rarhs"]
+
+[node name="EditorShell" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+script = ExtResource("1_0bbpv")
+
+[node name="VBoxRoot" type="VBoxContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 6
+
+[node name="TopBar" type="HBoxContainer" parent="VBoxRoot"]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+theme_override_constants/separation = 6
+
+[node name="BtnNew" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 0
+text = "new"
+
+[node name="BtnOpen" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "open"
+
+[node name="BtnSave" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "save"
+
+[node name="BtnSaveAs" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "save as"
+
+[node name="BtnExportV2" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "export"
+
+[node name="Sep1" type="VSeparator" parent="VBoxRoot/TopBar"]
+layout_mode = 2
+
+[node name="BtnUndo" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "undo"
+
+[node name="BtnRedo" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "redo"
+
+[node name="BtnFind" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "find"
+
+[node name="Sep2" type="VSeparator" parent="VBoxRoot/TopBar"]
+layout_mode = 2
+
+[node name="BtnValidate" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "validate"
+
+[node name="BtnEdgeEffects" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "edge effects"
+
+[node name="BtnPlay" type="Button" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+text = "play"
+
+[node name="Status" type="Label" parent="VBoxRoot/TopBar"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 1
+text = "ready"
+horizontal_alignment = 2
+clip_text = true
+
+[node name="Body" type="HSplitContainer" parent="VBoxRoot"]
+layout_mode = 2
+size_flags_vertical = 3
+split_offset = 260
+
+[node name="LeftPanel" type="VBoxContainer" parent="VBoxRoot/Body"]
+custom_minimum_size = Vector2(240, 0)
+layout_mode = 2
+theme_override_constants/separation = 8
+
+[node name="PaletteTitle" type="Label" parent="VBoxRoot/Body/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 1
+text = "nodes"
+
+[node name="NodePalette" type="VBoxContainer" parent="VBoxRoot/Body/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="BtnAddStart" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add start"
+
+[node name="BtnAddLine" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add line"
+
+[node name="BtnAddFan" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add fan"
+
+[node name="BtnAddChoice" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add choice"
+
+[node name="BtnAddCondition" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add condition"
+
+[node name="BtnAddBranch" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add branch"
+
+[node name="BtnAddEnd" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "add end"
+
+[node name="Sep" type="HSeparator" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+layout_mode = 2
+
+[node name="BtnGroupSelection" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "create group"
+
+[node name="BtnDeleteSelection" type="Button" parent="VBoxRoot/Body/LeftPanel/NodePalette"]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 28)
+layout_mode = 2
+text = "delete selected"
+
+[node name="QuickHelp" type="RichTextLabel" parent="VBoxRoot/Body/LeftPanel"]
+layout_mode = 2
+size_flags_vertical = 3
+text = "ctrl + z undo
+ctrl + y redo
+ctrl + f find
+del delete selection"
+
+[node name="GraphWorkspace" type="Control" parent="VBoxRoot/Body"]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+script = ExtResource("2_rarhs")
+
+[node name="Graph" type="GraphEdit" parent="VBoxRoot/Body/GraphWorkspace"]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+right_disconnects = true
+zoom_min = 0.5
+zoom_max = 2.0
+
+[node name="FileDialogs" type="Node" parent="."]
+
+[node name="OpenDialog" type="FileDialog" parent="FileDialogs"]
+unique_name_in_owner = true
+title = "Open a File"
+ok_button_text = "Open"
+file_mode = 0
+access = 2
+
+[node name="SaveDialog" type="FileDialog" parent="FileDialogs"]
+unique_name_in_owner = true
+auto_translate_mode = 1
+
+[node name="ExportDialog" type="FileDialog" parent="FileDialogs"]
+unique_name_in_owner = true
+auto_translate_mode = 1

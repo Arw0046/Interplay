@@ -1,0 +1,471 @@
+{
+  "connections": [
+    {
+      "from_node": "START_1770942450",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942453",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942453",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942457",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942453",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942459",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942453",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942462",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770942457",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942543",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942543",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942459",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770942462",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "END_1770942709",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770942459",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942752",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942919",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "END_1770942709",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942943",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942462",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942943",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770942459",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942752",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "BRANCH_1770943342",
+      "to_port": 0
+    },
+    {
+      "from_node": "CONDITION_1770943360",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "BRANCH_1770943342",
+      "to_port": 1
+    },
+    {
+      "from_node": "CHOICE_1770946237",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942919",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770946277",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942943",
+      "to_port": 0
+    },
+    {
+      "from_node": "BRANCH_1770943342",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770946237",
+      "to_port": 0
+    },
+    {
+      "from_node": "LINE_1770942752",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770946493",
+      "to_port": 0
+    },
+    {
+      "from_node": "CHOICE_1770946493",
+      "from_port": 0,
+      "keep_alive": false,
+      "to_node": "LINE_1770942943",
+      "to_port": 0
+    },
+    {
+      "from_node": "BRANCH_1770943342",
+      "from_port": 1,
+      "keep_alive": false,
+      "to_node": "CHOICE_1770946277",
+      "to_port": 0
+    }
+  ],
+  "edge_effects": {
+    "BRANCH_1770942818|0|LINE_1770942919|0": [],
+    "BRANCH_1770943342|0|CHOICE_1770946237|0": [],
+    "BRANCH_1770943342|1|CHOICE_1770946277|0": [],
+    "CHOICE_1770942457|0|LINE_1770942543|0": [],
+    "CHOICE_1770942459|0|LINE_1770942752|0": [],
+    "CHOICE_1770942462|0|END_1770942709|0": [],
+    "CHOICE_1770946237|0|LINE_1770942919|0": [],
+    "CHOICE_1770946277|0|LINE_1770942943|0": [],
+    "CHOICE_1770946493|0|LINE_1770942943|0": [],
+    "CONDITION_1770942788|0|BRANCH_1770942818|0": [],
+    "CONDITION_1770943360|0|BRANCH_1770943342|1": [],
+    "LINE_1770942453|0|CHOICE_1770942457|0": [],
+    "LINE_1770942453|0|CHOICE_1770942459|0": [],
+    "LINE_1770942453|0|CHOICE_1770942462|0": [],
+    "LINE_1770942543|0|CHOICE_1770942459|0": [],
+    "LINE_1770942752|0|BRANCH_1770942818|0": [],
+    "LINE_1770942752|0|BRANCH_1770943342|0": [],
+    "LINE_1770942752|0|CHOICE_1770946493|0": [],
+    "LINE_1770942919|0|END_1770942709|0": [],
+    "LINE_1770942943|0|CHOICE_1770942459|0": [],
+    "LINE_1770942943|0|CHOICE_1770942462|0": [],
+    "START_1770942450|0|LINE_1770942453|0": []
+  },
+  "nodes": [
+    {
+      "effects": [],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "START_1770942450",
+      "node_id": "",
+      "node_type": 0,
+      "pos": {
+        "x": -1060.0,
+        "y": 100.0
+      },
+      "size": {
+        "x": 169.0,
+        "y": 148.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "line_text": "Hold up, the city is locked down",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "LINE_1770942453",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": -820.0,
+        "y": 40.0
+      },
+      "size": {
+        "x": 340.0,
+        "y": 293.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "Whats going on",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770942457",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": -260.0,
+        "y": -160.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "line_text": "Everyone in town is being ordeered to lock their doors due to the recent ore attacks. Ive been ordered to not let anyone in or out",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "LINE_1770942543",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": 140.0,
+        "y": -180.0
+      },
+      "size": {
+        "x": 340.0,
+        "y": 293.0
+      }
+    },
+    {
+      "effects": [
+        {
+          "count": 1.0,
+          "item_id": "item_id",
+          "type": "GIVE_ITEM"
+        }
+      ],
+      "fields": {
+        "line_text": "Well do you have a passcode",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "LINE_1770942752",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": 1060.0,
+        "y": 0.0
+      },
+      "size": {
+        "x": 340.0,
+        "y": 371.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "END_1770942709",
+      "node_id": "",
+      "node_type": 6,
+      "pos": {
+        "x": 2940.0,
+        "y": 460.0
+      },
+      "size": {
+        "x": 160.0,
+        "y": 148.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "Ok",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770942462",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 2620.0,
+        "y": 840.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "flag_is_true": true,
+        "key": "has_passcode",
+        "kind": 1,
+        "op": 0,
+        "value": 1
+      },
+      "kind": "node",
+      "name": "CONDITION_1770943360",
+      "node_id": "",
+      "node_type": 4,
+      "pos": {
+        "x": 1040.0,
+        "y": -400.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 296.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "line_text": "ok go on in",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "LINE_1770942919",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": 2500.0,
+        "y": -260.0
+      },
+      "size": {
+        "x": 340.0,
+        "y": 293.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "I need to speak to the captain",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770942459",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 660.0,
+        "y": 80.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "No i dont",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770946277",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 2040.0,
+        "y": 220.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "line_text": "sorry unless you have a key i cant let you in",
+        "speaker": "guard",
+        "speaker_key": "",
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "LINE_1770942943",
+      "node_id": "",
+      "node_type": 1,
+      "pos": {
+        "x": 2180.0,
+        "y": 560.0
+      },
+      "size": {
+        "x": 340.0,
+        "y": 293.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "[Guess] its balogna12",
+        "consume": true,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770946493",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 1580.0,
+        "y": 580.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+        "choice_text": "yes I do",
+        "consume": false,
+        "text_key": ""
+      },
+      "kind": "node",
+      "name": "CHOICE_1770946237",
+      "node_id": "",
+      "node_type": 3,
+      "pos": {
+        "x": 2040.0,
+        "y": -200.0
+      },
+      "size": {
+        "x": 320.0,
+        "y": 234.0
+      }
+    },
+    {
+      "effects": [],
+      "fields": {
+
+      },
+      "kind": "node",
+      "name": "BRANCH_1770943342",
+      "node_id": "",
+      "node_type": 5,
+      "pos": {
+        "x": 1540.0,
+        "y": -40.0
+      },
+      "size": {
+        "x": 362.0,
+        "y": 323.0
+      }
+    }
+  ],
+  "version": 1
+}
